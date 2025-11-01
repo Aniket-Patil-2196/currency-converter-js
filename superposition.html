@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Superposition Theorem - 3D Engineering Infographic</title>
+    <link rel="stylesheet" href="./superposition-style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="canvas-container"></div>
+    
+    <!-- Overlay Text Elements -->
+    <div class="overlay-container">
+        <div class="meter-label left-label">
+            <div class="label-glow">
+                <h3>Response due to V1 only</h3>
+                <div class="meter-value">I₁ = 2.5A</div>
+            </div>
+        </div>
+        
+        <div class="meter-label right-label">
+            <div class="label-glow">
+                <h3>Response due to V2 only</h3>
+                <div class="meter-value">I₂ = 1.8A</div>
+            </div>
+        </div>
+        
+        <div class="center-title">
+            <h1>SUPERPOSITION THEOREM VERIFICATION</h1>
+            <p>Experimental Result Analysis</p>
+        </div>
+        
+        <div class="final-display">
+            <div class="display-panel">
+                <div class="display-label">FINAL TOTAL RESPONSE</div>
+                <div class="display-value">4.3A</div>
+                <div class="display-formula">= V1 response + V2 response</div>
+                <div class="display-calculation">= 2.5A + 1.8A</div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="./superposition.js"></script>
+</body>
+</html>
